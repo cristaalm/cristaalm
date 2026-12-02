@@ -1,106 +1,51 @@
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=30&duration=4000&color=37a23d&pause=1000&center=true&vCenter=true&width=550&lines=Hi+there!+I'm+Cristal+Medina+👋;Software+Engineer+%26+PM;Full-Stack+Developer;Costeñita+since+birth+🐚" />
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Cristal Medina — Software Engineer and Product & Project Manager. Open to internships 2027. Manzanillo, Mexico." />
 </div>
 
-<div align="center">
+<br/>
 
-_Software Engineering Student & Junior Developer_  
-<br>
+<p align="center">
+  <a href="https://www.linkedin.com/in/brisamedina"><img src="assets/btn-linkedin.svg" height="64" alt="LinkedIn: brisamedina" /></a>
+  <a href="mailto:brisamedina05@gmail.com"><img src="assets/btn-email.svg" height="64" alt="Email: say hi" /></a>
+  <a href="https://movaira.tech/"><img src="assets/btn-movaira.svg" height="64" alt="MOVAIRA: women in tech" /></a>
+  <a href="https://doi.org/10.3390/su18126281"><img src="assets/btn-paper.svg" height="64" alt="Paper: MDPI Sustainability 2026" /></a>
+</p>
 
-<a href="https://www.linkedin.com/in/brisamedina">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0e76a8?style=flat-square&logo=linkedin&logoColor=white" height="27" />
-</a>
-&nbsp;
-<a href="mailto:brisamedina05@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-DB4437?style=flat-square&logo=gmail&logoColor=white" height="27" />
-</a>
+<br/>
 
-</div>
+<img src="assets/sec-about.svg" width="100%" alt="01 About me" />
+<img src="assets/about.svg" width="100%" alt="I started programming in high school and never stopped building. I joined NAVI TECH GP as an intern and grew into a Junior Software Developer on a customs and logistics platform. The part I love most sits between people and code, which is why I'm moving toward Product Management, Technical PM and Product Engineering." />
 
----
+<br/><br/>
 
-## 👩‍💻 About Me
-I'm a **Software Engineering Student** at Universidad de Colima with **2.5+ years of hands-on experience**, growing from intern to **Junior Developer at NAVI TECH GP**.
+<img src="assets/sec-build.svg" width="100%" alt="02 How I build" />
+<img src="assets/how-i-build.svg" width="100%" alt="How I build: Listen, Define, Design, Build, Ship and learn, then iterate. Your MVP has too many features: start with what users actually need." />
 
-I’m passionate about building **clean, scalable systems**, improving the bridge between **backend logic**, **UI/UX**, and **mobile experiences**, and collaborating with teams to bring ideas to life with clarity and purpose.
+<br/><br/>
 
-### What I’m focusing on:
-- 🔭 Full-stack development using **.NET & Django**
-- 🚀 Leading **Renova**, an IoT + AI recycling project  
-- 🧩 Backend architecture & API design  
-- ✨ Crafting simple, intuitive interfaces  
+<img src="assets/sec-work.svg" width="100%" alt="03 What I'm working on" />
 
----
+<p align="center">
+  <a href="https://github.com/cristaalm/projectWeb"><img src="assets/card-ecosort.svg" width="49%" alt="EcoSort: Project Manager of a 6-person IoT and AI recycling team; peer-reviewed paper; Honorable Mention 2026" /></a>
+  <a href="https://navitechgp.com/"><img src="assets/card-navi.svg" width="49%" alt="Customs and logistics platform at NAVI TECH GP: 30+ modules, 9 user roles, Administrative Management module" /></a>
+</p>
+<p align="center">
+  <a href="https://movaira.tech/"><img src="assets/card-movaira.svg" width="49%" alt="MOVAIRA: founder; 2 events, 60+ attendees, 20K+ Instagram views in 30 days" /></a>
+  <a href="https://lnkd.in/p/e-XC4vse"><img src="assets/card-gemini.svg" width="49%" alt="Gemini Lab: 97% of 166 participants rated it useful; 88% felt ready to use Gemini" /></a>
+</p>
 
-## 🛠️ Tech Stack
+<br/>
 
-<div align="center">
+<img src="assets/sec-tools.svg" width="100%" alt="04 Toolbox" />
+<img src="assets/toolbox.svg" width="100%" alt="Product: requirements, use cases, UML, user flows, MVP scoping, roadmapping, Agile/Scrum, documentation. Build: C#, ASP.NET Core, Python, Django, Vue.js, HTML, Tailwind, Kotlin, REST APIs. Data and tools: PostgreSQL, MySQL, SQL Server, Git, Docker, Postman, n8n, Figma, Linux." />
 
-### **Backend & Core**
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/>
+<br/><br/>
 
-### **Frontend & Mobile**
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40"/>
+<p align="center">
+  <a href="FUN-FACTS.md"><img src="assets/click-me.svg" width="100%" alt="Tap me: a few things you won't find in my CV" /></a>
+</p>
 
-### **Data & Tools**
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40"/>
+<br/>
 
-</div>
+<img src="assets/quote.svg" width="100%" alt="It gets easier. Every day it gets a little easier. — BoJack Horseman. Consistency > Intensity." />
 
----
-
-## 🚀 Featured Project — **Renova**
-
-> **Role:** Project Manager + Full-Stack Developer  
-
-**Renova** is a smart recycling ecosystem combining:
-
-- **IoT:** Sensor-based smart container  
-- **AI:** Material classification powered by prompt-based workflows and automation through **n8n**  
-- **Mobile App:** Kotlin + Firebase Cloud Messaging (FCM)  
-- **Backend:** Django + .NET  
-- **Dashboard:** Web admin panel for control, metrics & operations  
-
-### My Contributions:
-- Planned and executed the full project roadmap  
-- Designed UX flows for the mobile app, admin dashboard, and hardware interface  
-- Developed Android functionality (Kotlin + FCM notifications)  
-- Built backend APIs and coordinated hardware–software integration  
-- Conducted usability testing and iterative UX improvements  
-
----
-
-## 💭 Philosophy
-
-<div align="center">
-  <table>
-    <tr style="border:none;">
-      <td style="border:none;" width="110" align="center">
-        <img src="https://preview.redd.it/bhuxryjamp8y.png?auto=webp&s=18df8841003bd65d122c4064e262b806fa1d9604" width="90" style="border-radius:12px;"/>
-      </td>
-      <td style="border:none; padding-left:10px;">
-        <blockquote>
-          "It gets easier. Every day it gets a little easier.  
-          But you gotta do it every day — that’s the hard part."
-          <br>
-          — <b>BoJack Horseman</b>
-        </blockquote>
-        <i>In coding: <b>Consistency > Intensity</b>.</i>
-      </td>
-    </tr>
-  </table>
-</div>
